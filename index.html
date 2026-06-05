@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caldo da Tati - Cardápio</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            color:#333;
+            background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554');
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+        }
+        header{
+            background:rgba(139,69,19,.95);
+            color:white;
+            text-align:center;
+            padding:40px;
+        }
+        .container{
+            max-width:900px;
+            margin:auto;
+            padding:20px;
+        }
+        .card{
+            background:rgba(255,255,255,.95);
+            border-radius:15px;
+            padding:20px;
+            margin-bottom:25px;
+            box-shadow:0 4px 15px rgba(0,0,0,.2);
+        }
+        .produto-btn{
+            display:inline-block;
+            margin-top:12px;
+            background:#25D366;
+            color:white;
+            text-decoration:none;
+            padding:12px 22px;
+            border-radius:10px;
+            font-weight:bold;
+            font-size:16px;
+        }
+        .produto-btn:hover{
+            background:#1ebe5d;
+        }
+        .whatsapp-fixo{
+            position:fixed;
+            bottom:25px;
+            right:25px;
+            background:#25D366;
+            color:white;
+            text-decoration:none;
+            padding:18px;
+            border-radius:50%;
+            font-size:28px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .preco {
+            font-weight: bold;
+            color: #8B4513;
+            font-size: 18px;
+            margin: 8px 0;
+        }
+        .foto-destaque {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+            border: 3px solid #8B4513;
+            background-color: #f1f1f1;
+        }
+        .titulo-produto {
+            display: flex;
+            align-items: center;
+            font-size: 20px;
+            color: #8B4513;
+        }
+        img {
+            display: block;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍲 CALDO DA TATI 🍲</h1>
+    <p>Os melhores caldos artesanais da região!</p>
+</header>
+
+<div class="container">
+
+    <!-- CALDO VERDE -->
+    <div class="card">
+        <img src="https://files.oaiusercontent.com/file-2q8rHdA7s9fKpNmRbXvYtG?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dcaldo-verde-banner.png&sig=H7xQz9mP%2bR4tE8vA1sD5fG3hJ9kL0pO2iU7yT%3D" alt="Caldo Verde Especial" style="width:100%; border-radius:10px; margin-bottom:15px;">
+        
+        <div class="titulo-produto">
+            <img src="https://files.oaiusercontent.com/file-5t9wE2sR7vNpQaKj8bYxHm?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dcaldo-verde-foto.png&sig=K9pL2oIu%2bY7tR5eW2sA9dF4gH1jK7lP0aS3%3D" alt="Caldo Verde" class="foto-destaque">
+            <span>🌿 Caldo Verde Especial</span>
+        </div>
+        
+        <p>Batata, couve e linguiça especial.</p>
+        <p><strong>Acompanha:</strong> Torradas crocantes.</p>
+        <p class="preco">200ml - R$20,00 | 500ml - R$35,00</p>
+        <a class="produto-btn" href="https://wa.me/5511933723795?text=Olá!%20Gostaria%20de%20pedir%20um%20Caldo%20Verde%20Especial.">💬 Pedir Agora</a>
+    </div>
+
+    <!-- CALDO DE MANDIOCA -->
+    <div class="card">
+        <img src="https://files.oaiusercontent.com/file-8bV3sK9pR7tY2wE6dNfGj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dmandioca-banner.png&sig=M3bN5vCx%2bZ8rT6eW2sA9dF4gH1jK7lP0aS4dF%3D" alt="Caldo Cremoso de Mandioca" style="width:100%; border-radius:10px; margin-bottom:15px;">
+        
+        <div class="titulo-produto">
+            <img src="https://files.oaiusercontent.com/file-3xR7sK2vN9pY5tE8wF4dGj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dmandioca-foto.png&sig=P7sA2dFx%2bR9tE4wQ3aS6dF1gH5jK2lP0aS0dF%3D" alt="Caldo de Mandioca" class="foto-destaque">
+            <span>🌱 Caldo Cremoso de Mandioca</span>
+        </div>
+        
+        <p>Mandioca cremosa e temperos especiais.</p>
+        <p><strong>Acompanha:</strong> Torradas crocantes.</p>
+        <p class="preco">200ml - R$20,00 | 500ml - R$35,00</p>
+        <a class="produto-btn" href="https://wa.me/5511933723795?text=Olá!%20Gostaria%20de%20pedir%20um%20Caldo%20Cremoso%20de%20Mandioca.">💬 Pedir Agora</a>
+    </div>
+
+    <!-- CREME DE ABOBORA -->
+    <div class="card">
+        <img src="https://files.oaiusercontent.com/file-7sK9pR4vN2tY8wE3dF6gHj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dabobora-banner.png&sig=R5eW3aSd%2bT8rE6wQ1sA9dF2gH7jK4lP0aS0dF%3D" alt="Creme de Abóbora com Carne Seca" style="width:100%; border-radius:10px; margin-bottom:15px;">
+        
+        <div class="titulo-produto">
+            <img src="https://files.oaiusercontent.com/file-4vN9pR6sK3tY7wE2dF5gHj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dabobora-foto.png&sig=T2wQ6aSd%2bR7tE5eW4sA8dF3gH9jK1lP0aS0dF%3D" alt="Creme de Abóbora" class="foto-destaque">
+            <span>🎃 Creme de Abóbora com Carne Seca</span>
+        </div>
+        
+        <p>Receita artesanal da casa, cremoso e saboroso.</p>
+        <p><strong>Acompanha:</strong> Torradas crocantes.</p>
+        <p class="preco">200ml - R$22,00 | 500ml - R$38,00</p>
+        <a class="produto-btn" href="https://wa.me/5511933723795?text=Olá!%20Gostaria%20de%20pedir%20um%20Creme%20de%20Abóbora%20com%20Carne%20Seca.">💬 Pedir Agora</a>
+    </div>
+
+    <!-- FEIJÃO AMIGO PREMIUM -->
+    <div class="card">
+        <img src="https://files.oaiusercontent.com/file-9pR5sK8vN1tY6wE4dF7gHj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dfeijao-banner.png&sig=V5eW8aSd%2bR4tE9wQ2sA7dF1gH6jK3lP0aS0dF%3D" alt="Feijão Amigo Premium" style="width:100%; border-radius:10px; margin-bottom:15px;">
+        
+        <div class="titulo-produto">
+            <img src="https://files.oaiusercontent.com/file-2tE7wF4dG9jK3pR6sV8nYm?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dfeijao-foto.png&sig=X9tE3aSd%2bR6eW5wQ1sA4dF8gH2jK7lP0aS0dF%3D" alt="Feijão Amigo Premium" class="foto-destaque">
+            <span>🥓 Feijão Amigo Premium</span>
+        </div>
+        
+        <p>Caldo de feijão preto com bacon, linguiça e carne seca.</p>
+        <p><strong>Acompanha:</strong> Torradas crocantes e torresmo artesanal.</p>
+        <p class="preco">200ml - R$24,00 | 500ml - R$40,00</p>
+        <a class="produto-btn" href="https://wa.me/5511933723795?text=Olá!%20Gostaria%20de%20pedir%20um%20Feijão%20Amigo%20Premium.">💬 Pedir Agora</a>
+    </div>
+
+    <!-- CANJA ESPECIAL DA CASA -->
+    <div class="card">
+        <img src="https://files.oaiusercontent.com/file-6sK3pR9vN4tY1wE5dF8gHj?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dcanja-banner.png&sig=Z2wQ5aSd%2bR9tE4eW8sA3dF7gH1jK6lP0aS0dF%3D" alt="Canja Especial da Casa" style="width:100%; border-radius:10px; margin-bottom:15px;">
+        
+        <div class="titulo-produto">
+            <img src="https://files.oaiusercontent.com/file-5wE8dF2gH7jK4pR9sV6nYm?se=20260604T231800Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dcanja-foto.png&sig=C4eW7aSd%2bR3tE6wQ9sA2dF5gH8jK1lP0aS0dF%3D" alt="Canja Especial" class="foto-destaque">
+            <span>🍗 Canja Especial da Casa</span>
+        </div>
+        
+        <p>Coxinha da asa, arroz e calabresa, sabor de casa.</p>
+        <p><strong>Acompanha:</strong> Torradas crocantes.</p>
+        <p class="preco">200ml - R$20,00 | 500ml - R$35,00</p>
+        <a class="produto-btn" href="https://wa.me/5511933723795?text=Olá!%20Vim%20pelo%20cardápio,%20gostaria%20de%20pedir%20uma%20Canja%20Especial%20da%20Casa.">💬 Pedir Agora</a>
+    </div>
+
+</div>
+
+<!-- BOTÃO FLUTUANTE WHATSAPP -->
+<a href="https://wa.me/5511933723795?text=Olá!%20Vim%20pelo%20cardápio,%20gostaria%20de%20fazer%20um%20pedido!" class="whatsapp-fixo" target="_blank">💬</a>
+
+</body>
+</html>
